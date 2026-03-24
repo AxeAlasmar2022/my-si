@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+<meta charset="UTF-8">
+<title>Dashboard</title>
+<style>
+body {
+    font-family: Arial;
+    background: #0f172a;
+    color: white;
+    text-align: center;
+}
+.card {
+    background: #1e293b;
+    padding: 20px;
+    margin: 20px;
+    border-radius: 15px;
+    display: inline-block;
+    width: 200px;
+}
+h1 { color: #38bdf8; }
+</style>
+</head>
+<body>
+
+<h1>لوحة التحكم 🚀</h1>
+
+<div class="card">
+    <h2>👤 المستخدمين</h2>
+    <p id="users">0</p>
+</div>
+
+<div class="card">
+    <h2>💰 الأرباح</h2>
+    <p id="money">$0</p>
+</div>
+
+<div class="card">
+    <h2>🟢 الحالة</h2>
+    <p>Online</p>
+</div>
+
+<script>
+document.getElementById("users").innerText = 120;
+document.getElementById("money").innerText = "$530";
+</script>
+
+</body>
+</html>
